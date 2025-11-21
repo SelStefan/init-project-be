@@ -1,0 +1,6 @@
+@init_project_be_HostAddress = http://localhost:5055
+
+GET {{init_project_be_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
